@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\lenhuthuc\\24521747_LeNhuThuc_DaDangSinhThai\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\Downloads\\full_main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{844EF4F5-1A75-4B36-8032-85E06F0704F0}|24521747_LeNhuThuc_DaDangSinhThai\\24521747_LeNhuThuc_DaDangSinhThai.vcxproj|C:\\lenhuthuc\\24521747_LeNhuThuc_DaDangSinhThai\\24521747_LeNhuThuc_DaDangSinhThai\\MoiTruong.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{844EF4F5-1A75-4B36-8032-85E06F0704F0}|24521747_LeNhuThuc_DaDangSinhThai\\24521747_LeNhuThuc_DaDangSinhThai.vcxproj|solutionrelative:24521747_LeNhuThuc_DaDangSinhThai\\MoiTruong.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{844EF4F5-1A75-4B36-8032-85E06F0704F0}|24521747_LeNhuThuc_DaDangSinhThai\\24521747_LeNhuThuc_DaDangSinhThai.vcxproj|C:\\lenhuthuc\\24521747_LeNhuThuc_DaDangSinhThai\\24521747_LeNhuThuc_DaDangSinhThai\\Ech.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{844EF4F5-1A75-4B36-8032-85E06F0704F0}|24521747_LeNhuThuc_DaDangSinhThai\\24521747_LeNhuThuc_DaDangSinhThai.vcxproj|solutionrelative:24521747_LeNhuThuc_DaDangSinhThai\\Ech.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{844EF4F5-1A75-4B36-8032-85E06F0704F0}|24521747_LeNhuThuc_DaDangSinhThai\\24521747_LeNhuThuc_DaDangSinhThai.vcxproj|C:\\lenhuthuc\\24521747_LeNhuThuc_DaDangSinhThai\\24521747_LeNhuThuc_DaDangSinhThai\\Buom.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{844EF4F5-1A75-4B36-8032-85E06F0704F0}|24521747_LeNhuThuc_DaDangSinhThai\\24521747_LeNhuThuc_DaDangSinhThai.vcxproj|solutionrelative:24521747_LeNhuThuc_DaDangSinhThai\\Buom.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "full_main.cpp",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\full_main.cpp",
+              "RelativeDocumentMoniker": "..\\..\\Users\\admin\\Downloads\\full_main.cpp",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\full_main.cpp",
+              "RelativeToolTip": "..\\..\\Users\\admin\\Downloads\\full_main.cpp",
+              "ViewState": "AgIAACQBAAAAAAAAAAAYwDIBAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-03T16:44:41.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MoiTruong.cpp",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_LeNhuThuc_DaDangSinhThai\\24521747_LeNhuThuc_DaDangSinhThai\\MoiTruong.cpp",
+              "RelativeDocumentMoniker": "24521747_LeNhuThuc_DaDangSinhThai\\MoiTruong.cpp",
+              "ToolTip": "C:\\lenhuthuc\\24521747_LeNhuThuc_DaDangSinhThai\\24521747_LeNhuThuc_DaDangSinhThai\\MoiTruong.cpp",
+              "RelativeToolTip": "24521747_LeNhuThuc_DaDangSinhThai\\MoiTruong.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-03T16:42:19.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Ech.cpp",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_LeNhuThuc_DaDangSinhThai\\24521747_LeNhuThuc_DaDangSinhThai\\Ech.cpp",
+              "RelativeDocumentMoniker": "24521747_LeNhuThuc_DaDangSinhThai\\Ech.cpp",
+              "ToolTip": "C:\\lenhuthuc\\24521747_LeNhuThuc_DaDangSinhThai\\24521747_LeNhuThuc_DaDangSinhThai\\Ech.cpp",
+              "RelativeToolTip": "24521747_LeNhuThuc_DaDangSinhThai\\Ech.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-03T16:42:18.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Buom.cpp",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_LeNhuThuc_DaDangSinhThai\\24521747_LeNhuThuc_DaDangSinhThai\\Buom.cpp",
+              "RelativeDocumentMoniker": "24521747_LeNhuThuc_DaDangSinhThai\\Buom.cpp",
+              "ToolTip": "C:\\lenhuthuc\\24521747_LeNhuThuc_DaDangSinhThai\\24521747_LeNhuThuc_DaDangSinhThai\\Buom.cpp",
+              "RelativeToolTip": "24521747_LeNhuThuc_DaDangSinhThai\\Buom.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-03T16:42:13.514Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

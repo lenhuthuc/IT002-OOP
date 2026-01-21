@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\lenhuthuc\\24521747_BT03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E92B03-FEDE-4FDE-BE5F-4A601AC331EC}|Bai12\\Bai12.vcxproj|C:\\lenhuthuc\\24521747_BT03\\Bai12\\DiemKhongGian.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A8E92B03-FEDE-4FDE-BE5F-4A601AC331EC}|Bai12\\Bai12.vcxproj|solutionrelative:Bai12\\DiemKhongGian.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DiemKhongGian.cpp",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT03\\Bai12\\DiemKhongGian.cpp",
+              "RelativeDocumentMoniker": "Bai12\\DiemKhongGian.cpp",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT03\\Bai12\\DiemKhongGian.cpp",
+              "RelativeToolTip": "Bai12\\DiemKhongGian.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-17T08:00:28.903Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

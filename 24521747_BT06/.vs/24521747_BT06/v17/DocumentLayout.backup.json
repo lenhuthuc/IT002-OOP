@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\lenhuthuc\\24521747_BT06\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6630110E-DCAC-4618-A076-78DA3DE14DEB}|Bai01\\Bai01.vcxproj|C:\\lenhuthuc\\24521747_BT06\\Bai01\\PhanSo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6630110E-DCAC-4618-A076-78DA3DE14DEB}|Bai01\\Bai01.vcxproj|solutionrelative:Bai01\\PhanSo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B88A394-02CF-438F-A812-D2F504BADADE}|Bai04\\Bai04.vcxproj|C:\\lenhuthuc\\24521747_BT06\\Bai04\\DaThuc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7B88A394-02CF-438F-A812-D2F504BADADE}|Bai04\\Bai04.vcxproj|solutionrelative:Bai04\\DaThuc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E9342E6-6A0B-43A8-915E-04AED78A080C}|Bai03\\Bai03.vcxproj|C:\\lenhuthuc\\24521747_BT06\\Bai03\\DonThuc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2E9342E6-6A0B-43A8-915E-04AED78A080C}|Bai03\\Bai03.vcxproj|solutionrelative:Bai03\\DonThuc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49FA18B5-0559-47D4-AFFD-30607E033791}|Bai02\\Bai02.vcxproj|C:\\lenhuthuc\\24521747_BT06\\Bai02\\SoPhuc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{49FA18B5-0559-47D4-AFFD-30607E033791}|Bai02\\Bai02.vcxproj|solutionrelative:Bai02\\SoPhuc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6630110E-DCAC-4618-A076-78DA3DE14DEB}|Bai01\\Bai01.vcxproj|C:\\lenhuthuc\\24521747_BT06\\Bai01\\PhanSo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6630110E-DCAC-4618-A076-78DA3DE14DEB}|Bai01\\Bai01.vcxproj|solutionrelative:Bai01\\PhanSo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6630110E-DCAC-4618-A076-78DA3DE14DEB}|Bai01\\Bai01.vcxproj|C:\\lenhuthuc\\24521747_BT06\\Bai01\\source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6630110E-DCAC-4618-A076-78DA3DE14DEB}|Bai01\\Bai01.vcxproj|solutionrelative:Bai01\\source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DaThuc.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT06\\Bai04\\DaThuc.h",
+              "RelativeDocumentMoniker": "Bai04\\DaThuc.h",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT06\\Bai04\\DaThuc.h",
+              "RelativeToolTip": "Bai04\\DaThuc.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-05T02:25:15.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DonThuc.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT06\\Bai03\\DonThuc.h",
+              "RelativeDocumentMoniker": "Bai03\\DonThuc.h",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT06\\Bai03\\DonThuc.h",
+              "RelativeToolTip": "Bai03\\DonThuc.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-05T02:25:05.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SoPhuc.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT06\\Bai02\\SoPhuc.h",
+              "RelativeDocumentMoniker": "Bai02\\SoPhuc.h",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT06\\Bai02\\SoPhuc.h",
+              "RelativeToolTip": "Bai02\\SoPhuc.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-05T02:24:56.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PhanSo.cpp",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT06\\Bai01\\PhanSo.cpp",
+              "RelativeDocumentMoniker": "Bai01\\PhanSo.cpp",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT06\\Bai01\\PhanSo.cpp",
+              "RelativeToolTip": "Bai01\\PhanSo.cpp",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAnwBYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-05T02:24:49.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PhanSo.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT06\\Bai01\\PhanSo.h",
+              "RelativeDocumentMoniker": "Bai01\\PhanSo.h",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT06\\Bai01\\PhanSo.h",
+              "RelativeToolTip": "Bai01\\PhanSo.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-05T02:24:38.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "source.cpp",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT06\\Bai01\\source.cpp",
+              "RelativeDocumentMoniker": "Bai01\\source.cpp",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT06\\Bai01\\source.cpp",
+              "RelativeToolTip": "Bai01\\source.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-05T02:15:33.817Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

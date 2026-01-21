@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1726455932 source:c:\lenhuthuc\buoi2\main.cpp
+	<iostream>
+	<bits/stdc++.h>
+

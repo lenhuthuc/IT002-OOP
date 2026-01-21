@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\lenhuthuc\\CtyLapTop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\corei7.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|solutionrelative:CtyLapTop\\corei7.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\corei5.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|solutionrelative:CtyLapTop\\corei5.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\LapTop.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|solutionrelative:CtyLapTop\\LapTop.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\CPU.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|solutionrelative:CtyLapTop\\CPU.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\corei3.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|solutionrelative:CtyLapTop\\corei3.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\corei7.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|solutionrelative:CtyLapTop\\corei7.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\corei5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|solutionrelative:CtyLapTop\\corei5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\corei3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|solutionrelative:CtyLapTop\\corei3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\CPU.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|solutionrelative:CtyLapTop\\CPU.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{459215D2-088D-4EDF-9C0C-72F4448813AA}|CtyLapTop\\CtyLapTop.vcxproj|solutionrelative:CtyLapTop\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "corei7.cpp",
+              "DocumentMoniker": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\corei7.cpp",
+              "RelativeDocumentMoniker": "CtyLapTop\\corei7.cpp",
+              "ToolTip": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\corei7.cpp*",
+              "RelativeToolTip": "CtyLapTop\\corei7.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-04T15:53:24.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "corei7.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\corei7.h",
+              "RelativeDocumentMoniker": "CtyLapTop\\corei7.h",
+              "ToolTip": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\corei7.h*",
+              "RelativeToolTip": "CtyLapTop\\corei7.h*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-04T15:52:53.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "corei5.cpp",
+              "DocumentMoniker": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\corei5.cpp",
+              "RelativeDocumentMoniker": "CtyLapTop\\corei5.cpp",
+              "ToolTip": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\corei5.cpp*",
+              "RelativeToolTip": "CtyLapTop\\corei5.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-04T15:51:41.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "corei5.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\corei5.h",
+              "RelativeDocumentMoniker": "CtyLapTop\\corei5.h",
+              "ToolTip": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\corei5.h*",
+              "RelativeToolTip": "CtyLapTop\\corei5.h*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-04T15:51:09.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CPU.cpp",
+              "DocumentMoniker": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\CPU.cpp",
+              "RelativeDocumentMoniker": "CtyLapTop\\CPU.cpp",
+              "ToolTip": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\CPU.cpp*",
+              "RelativeToolTip": "CtyLapTop\\CPU.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-04T15:41:23.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "corei3.cpp",
+              "DocumentMoniker": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\corei3.cpp",
+              "RelativeDocumentMoniker": "CtyLapTop\\corei3.cpp",
+              "ToolTip": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\corei3.cpp*",
+              "RelativeToolTip": "CtyLapTop\\corei3.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-04T15:41:22.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "corei3.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\corei3.h",
+              "RelativeDocumentMoniker": "CtyLapTop\\corei3.h",
+              "ToolTip": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\corei3.h*",
+              "RelativeToolTip": "CtyLapTop\\corei3.h*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-04T15:40:28.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CPU.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\CPU.h",
+              "RelativeDocumentMoniker": "CtyLapTop\\CPU.h",
+              "ToolTip": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\CPU.h*",
+              "RelativeToolTip": "CtyLapTop\\CPU.h*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-04T15:20:28.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LapTop.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\LapTop.h",
+              "RelativeDocumentMoniker": "CtyLapTop\\LapTop.h",
+              "ToolTip": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\LapTop.h*",
+              "RelativeToolTip": "CtyLapTop\\LapTop.h*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-04T15:18:42.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\Source.cpp",
+              "RelativeDocumentMoniker": "CtyLapTop\\Source.cpp",
+              "ToolTip": "C:\\lenhuthuc\\CtyLapTop\\CtyLapTop\\Source.cpp*",
+              "RelativeToolTip": "CtyLapTop\\Source.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-04T15:18:04.249Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

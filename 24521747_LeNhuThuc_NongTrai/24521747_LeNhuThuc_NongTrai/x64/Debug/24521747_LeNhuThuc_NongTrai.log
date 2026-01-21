@@ -1,0 +1,4 @@
+﻿  NongTrai.cpp
+C:\lenhuthuc\24521747_LeNhuThuc_NongTrai\24521747_LeNhuThuc_NongTrai\NongTrai.cpp(40,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\lenhuthuc\24521747_LeNhuThuc_NongTrai\24521747_LeNhuThuc_NongTrai\NongTrai.cpp(77,2): warning C4154: deletion of an array expression; conversion to pointer supplied
+  24521747_LeNhuThuc_NongTrai.vcxproj -> C:\lenhuthuc\24521747_LeNhuThuc_NongTrai\x64\Debug\24521747_LeNhuThuc_NongTrai.exe

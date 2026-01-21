@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\lenhuthuc\\24521747_BT07\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B7934E-4130-47BA-9D16-F363116F0D5B}|Bai05\\Bai05.vcxproj|C:\\lenhuthuc\\24521747_BT07\\Bai05\\SoPhuc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D8B7934E-4130-47BA-9D16-F363116F0D5B}|Bai05\\Bai05.vcxproj|solutionrelative:Bai05\\SoPhuc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B7934E-4130-47BA-9D16-F363116F0D5B}|Bai05\\Bai05.vcxproj|C:\\lenhuthuc\\24521747_BT07\\Bai05\\source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D8B7934E-4130-47BA-9D16-F363116F0D5B}|Bai05\\Bai05.vcxproj|solutionrelative:Bai05\\source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B7934E-4130-47BA-9D16-F363116F0D5B}|Bai05\\Bai05.vcxproj|C:\\lenhuthuc\\24521747_BT07\\Bai05\\SoPhuc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D8B7934E-4130-47BA-9D16-F363116F0D5B}|Bai05\\Bai05.vcxproj|solutionrelative:Bai05\\SoPhuc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60C92ABF-1FE9-47B7-A493-F7B05D9A96CE}|Bai04\\Bai04.vcxproj|C:\\lenhuthuc\\24521747_BT07\\Bai04\\ThoiGian.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{60C92ABF-1FE9-47B7-A493-F7B05D9A96CE}|Bai04\\Bai04.vcxproj|solutionrelative:Bai04\\ThoiGian.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60C92ABF-1FE9-47B7-A493-F7B05D9A96CE}|Bai04\\Bai04.vcxproj|C:\\lenhuthuc\\24521747_BT07\\Bai04\\DuongThang.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{60C92ABF-1FE9-47B7-A493-F7B05D9A96CE}|Bai04\\Bai04.vcxproj|solutionrelative:Bai04\\DuongThang.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B48BBA39-7059-4F01-859F-EC7FD8F3BF37}|Bai06\\Bai06.vcxproj|C:\\lenhuthuc\\24521747_BT07\\Bai06\\DuongTron.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B48BBA39-7059-4F01-859F-EC7FD8F3BF37}|Bai06\\Bai06.vcxproj|solutionrelative:Bai06\\DuongTron.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B48BBA39-7059-4F01-859F-EC7FD8F3BF37}|Bai06\\Bai06.vcxproj|C:\\lenhuthuc\\24521747_BT07\\Bai06\\Diem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B48BBA39-7059-4F01-859F-EC7FD8F3BF37}|Bai06\\Bai06.vcxproj|solutionrelative:Bai06\\Diem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60C92ABF-1FE9-47B7-A493-F7B05D9A96CE}|Bai04\\Bai04.vcxproj|C:\\lenhuthuc\\24521747_BT07\\Bai04\\TamGiac.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{60C92ABF-1FE9-47B7-A493-F7B05D9A96CE}|Bai04\\Bai04.vcxproj|solutionrelative:Bai04\\TamGiac.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60C92ABF-1FE9-47B7-A493-F7B05D9A96CE}|Bai04\\Bai04.vcxproj|C:\\lenhuthuc\\24521747_BT07\\Bai04\\Ngay.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{60C92ABF-1FE9-47B7-A493-F7B05D9A96CE}|Bai04\\Bai04.vcxproj|solutionrelative:Bai04\\Ngay.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60C92ABF-1FE9-47B7-A493-F7B05D9A96CE}|Bai04\\Bai04.vcxproj|C:\\lenhuthuc\\24521747_BT07\\Bai04\\HinhCau.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{60C92ABF-1FE9-47B7-A493-F7B05D9A96CE}|Bai04\\Bai04.vcxproj|solutionrelative:Bai04\\HinhCau.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60C92ABF-1FE9-47B7-A493-F7B05D9A96CE}|Bai04\\Bai04.vcxproj|C:\\lenhuthuc\\24521747_BT07\\Bai04\\DonThuc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{60C92ABF-1FE9-47B7-A493-F7B05D9A96CE}|Bai04\\Bai04.vcxproj|solutionrelative:Bai04\\DonThuc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60C92ABF-1FE9-47B7-A493-F7B05D9A96CE}|Bai04\\Bai04.vcxproj|C:\\lenhuthuc\\24521747_BT07\\Bai04\\DiemKhongGian.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{60C92ABF-1FE9-47B7-A493-F7B05D9A96CE}|Bai04\\Bai04.vcxproj|solutionrelative:Bai04\\DiemKhongGian.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60C92ABF-1FE9-47B7-A493-F7B05D9A96CE}|Bai04\\Bai04.vcxproj|C:\\lenhuthuc\\24521747_BT07\\Bai04\\Diem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{60C92ABF-1FE9-47B7-A493-F7B05D9A96CE}|Bai04\\Bai04.vcxproj|solutionrelative:Bai04\\Diem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "source.cpp",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT07\\Bai05\\source.cpp",
+              "RelativeDocumentMoniker": "Bai05\\source.cpp",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT07\\Bai05\\source.cpp",
+              "RelativeToolTip": "Bai05\\source.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-05T02:41:37.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SoPhuc.cpp",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT07\\Bai05\\SoPhuc.cpp",
+              "RelativeDocumentMoniker": "Bai05\\SoPhuc.cpp",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT07\\Bai05\\SoPhuc.cpp",
+              "RelativeToolTip": "Bai05\\SoPhuc.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-05T02:35:51.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ThoiGian.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT07\\Bai04\\ThoiGian.h",
+              "RelativeDocumentMoniker": "Bai04\\ThoiGian.h",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT07\\Bai04\\ThoiGian.h",
+              "RelativeToolTip": "Bai04\\ThoiGian.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-05T02:27:00.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TamGiac.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT07\\Bai04\\TamGiac.h",
+              "RelativeDocumentMoniker": "Bai04\\TamGiac.h",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT07\\Bai04\\TamGiac.h",
+              "RelativeToolTip": "Bai04\\TamGiac.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-05T02:26:43.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Ngay.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT07\\Bai04\\Ngay.h",
+              "RelativeDocumentMoniker": "Bai04\\Ngay.h",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT07\\Bai04\\Ngay.h",
+              "RelativeToolTip": "Bai04\\Ngay.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-05T02:26:30.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HinhCau.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT07\\Bai04\\HinhCau.h",
+              "RelativeDocumentMoniker": "Bai04\\HinhCau.h",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT07\\Bai04\\HinhCau.h",
+              "RelativeToolTip": "Bai04\\HinhCau.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-05T02:26:00.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DuongThang.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT07\\Bai04\\DuongThang.h",
+              "RelativeDocumentMoniker": "Bai04\\DuongThang.h",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT07\\Bai04\\DuongThang.h",
+              "RelativeToolTip": "Bai04\\DuongThang.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-05T02:24:30.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DonThuc.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT07\\Bai04\\DonThuc.h",
+              "RelativeDocumentMoniker": "Bai04\\DonThuc.h",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT07\\Bai04\\DonThuc.h",
+              "RelativeToolTip": "Bai04\\DonThuc.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-05T02:24:28.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SoPhuc.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT07\\Bai05\\SoPhuc.h",
+              "RelativeDocumentMoniker": "Bai05\\SoPhuc.h",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT07\\Bai05\\SoPhuc.h",
+              "RelativeToolTip": "Bai05\\SoPhuc.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-05T02:23:44.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Diem.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT07\\Bai06\\Diem.h",
+              "RelativeDocumentMoniker": "Bai06\\Diem.h",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT07\\Bai06\\Diem.h",
+              "RelativeToolTip": "Bai06\\Diem.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-05T02:22:56.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DuongTron.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT07\\Bai06\\DuongTron.h",
+              "RelativeDocumentMoniker": "Bai06\\DuongTron.h",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT07\\Bai06\\DuongTron.h",
+              "RelativeToolTip": "Bai06\\DuongTron.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-05T02:23:17.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DiemKhongGian.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT07\\Bai04\\DiemKhongGian.h",
+              "RelativeDocumentMoniker": "Bai04\\DiemKhongGian.h",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT07\\Bai04\\DiemKhongGian.h",
+              "RelativeToolTip": "Bai04\\DiemKhongGian.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-05T02:24:26.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Diem.h",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_BT07\\Bai04\\Diem.h",
+              "RelativeDocumentMoniker": "Bai04\\Diem.h",
+              "ToolTip": "C:\\lenhuthuc\\24521747_BT07\\Bai04\\Diem.h",
+              "RelativeToolTip": "Bai04\\Diem.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-05T02:24:08.848Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\lenhuthuc\\24521747_LeNhuThuc_DDSinhThai\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38E0DDA9-B6CA-4843-BF25-F34DD33F8EDD}|24521747_LeNhuThuc_DDSinhThai\\24521747_LeNhuThuc_DDSinhThai.vcxproj|C:\\lenhuthuc\\24521747_LeNhuThuc_DDSinhThai\\24521747_LeNhuThuc_DDSinhThai\\DaDangSinhThai.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{38E0DDA9-B6CA-4843-BF25-F34DD33F8EDD}|24521747_LeNhuThuc_DDSinhThai\\24521747_LeNhuThuc_DDSinhThai.vcxproj|solutionrelative:24521747_LeNhuThuc_DDSinhThai\\DaDangSinhThai.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DaDangSinhThai.cpp",
+              "DocumentMoniker": "C:\\lenhuthuc\\24521747_LeNhuThuc_DDSinhThai\\24521747_LeNhuThuc_DDSinhThai\\DaDangSinhThai.cpp",
+              "RelativeDocumentMoniker": "24521747_LeNhuThuc_DDSinhThai\\DaDangSinhThai.cpp",
+              "ToolTip": "C:\\lenhuthuc\\24521747_LeNhuThuc_DDSinhThai\\24521747_LeNhuThuc_DDSinhThai\\DaDangSinhThai.cpp",
+              "RelativeToolTip": "24521747_LeNhuThuc_DDSinhThai\\DaDangSinhThai.cpp",
+              "ViewState": "AgIAALIAAAAAAAAAAAAYwL8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-03T16:48:36.837Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
